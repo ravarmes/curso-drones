@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drones e Impressoras 3D: Operação e Manutenção – Matriz Curricular (200h)</title>
+    <meta name="description"
+        content="Curso Drones e Impressoras 3D: Operação e Manutenção – 4 disciplinas, 200 horas de aprendizado em operação de drones, mapeamento aéreo, modelagem e impressão 3D.">
+    <meta name="robots" content="index,follow">
+    <meta name="theme-color" content="#3b6fd4">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Drones e Impressoras 3D: Operação e Manutenção – Matriz Curricular (200h)">
+    <meta property="og:description"
+        content="Curso Drones e Impressoras 3D: Operação e Manutenção – 4 disciplinas, 200 horas de aprendizado em operação de drones, mapeamento aéreo, modelagem e impressão 3D.">
+    <meta property="og:locale" content="pt_BR">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Drones e Impressoras 3D: Operação e Manutenção – Matriz Curricular (200h)">
+    <meta name="twitter:description"
+        content="Curso Drones e Impressoras 3D: Operação e Manutenção – 4 disciplinas, 200 horas de aprendizado em operação de drones, mapeamento aéreo, modelagem e impressão 3D.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #f5f7fa;
+            --bg-secondary: #eef1f6;
+            --bg-card: #ffffff;
+            --bg-card-hover: #f0f4ff;
+            --surface: #e8ecf3;
+            --border: rgba(60, 80, 130, 0.12);
+            --border-active: rgba(55, 100, 200, 0.30);
+
+            --text-primary: #1e293b;
+            --text-secondary: #475569;
+            --text-muted: #94a3b8;
+
+            --accent-1: #3b6fd4;
+            --accent-1-bg: rgba(59, 111, 212, 0.08);
+            --accent-2: #7c5bbf;
+            --accent-2-bg: rgba(124, 91, 191, 0.08);
+            --accent-3: #0f9d6e;
+            --accent-3-bg: rgba(15, 157, 110, 0.08);
+            --accent-4: #d97706;
+            --accent-4-bg: rgba(217, 119, 6, 0.08);
+
+            --gradient-1: linear-gradient(135deg, #3b6fd4 0%, #5b8def 100%);
+            --gradient-2: linear-gradient(135deg, #7c5bbf 0%, #a78bfa 100%);
+            --gradient-3: linear-gradient(135deg, #0f9d6e 0%, #34d399 100%);
+            --gradient-4: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+            --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.10);
+            --radius: 16px;
+            --radius-sm: 10px;
+            --radius-xs: 6px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        /* ── Header Logos ── */
+        .header-logos {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 48px;
+            margin-bottom: 32px;
+            animation: fadeInUp 0.5s ease both;
+        }
+
+        .header-logos img {
+            height: 68px;
+            width: auto;
+            object-fit: contain;
+            filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.08));
+            transition: transform 0.3s ease;
+            cursor: zoom-in;
+        }
+
+        .header-logos img:hover {
+            transform: scale(1.05);
+        }
+
+        /* ── Lightbox ── */
+        .lightbox-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: zoom-out;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+
+        .lightbox-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .lightbox-overlay img {
+            max-width: 90vw;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 12px;
+            box-shadow: 0 12px 48px rgba(0, 0, 0, 0.4);
+            transform: scale(0.85);
+            transition: transform 0.3s ease;
+        }
+
+        .lightbox-overlay.active img {
+            transform: scale(1);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 24px;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: none;
+            background: rgba(255, 255, 255, 0.15);
+            color: #fff;
+            font-size: 1.4rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.2s;
+        }
+
+        .lightbox-close:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        /* ── Hero ── */
+        .hero {
+            position: relative;
+            overflow: hidden;
+            padding: 48px 24px 60px;
+            text-align: center;
+            background: linear-gradient(180deg, #dce6f6 0%, #eef2f9 40%, var(--bg-primary) 100%);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -200px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(59, 111, 212, 0.06) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--accent-1-bg);
+            border: 1px solid var(--border);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--accent-1);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            font-weight: 900;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, #1e293b 30%, var(--accent-1) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            color: var(--text-secondary);
+            max-width: 650px;
+            margin: 0 auto 40px;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .hero-stat {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .hero-stat-value {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--accent-1);
+        }
+
+        .hero-stat-label {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            font-weight: 600;
+        }
+
+        /* ── Container ── */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ── Section ── */
+        .section {
+            padding: 60px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .section-header h2 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+            letter-spacing: -0.02em;
+        }
+
+        .section-header p {
+            color: var(--text-secondary);
+            font-size: 1rem;
+        }
+
+        /* ── Discipline Cards ── */
+        .disciplines-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .discipline-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px;
+            transition: all 0.3s ease;
+            cursor: default;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .discipline-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            border-radius: var(--radius) var(--radius) 0 0;
+        }
+
+        .discipline-card[data-disc="drone"]::before {
+            background: var(--gradient-1);
+        }
+
+        .discipline-card[data-disc="proj-drone"]::before {
+            background: var(--gradient-2);
+        }
+
+        .discipline-card[data-disc="imp3d"]::before {
+            background: var(--gradient-3);
+        }
+
+        .discipline-card[data-disc="proj-imp3d"]::before {
+            background: var(--gradient-4);
+        }
+
+        .discipline-card:hover {
+            border-color: var(--border-active);
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .disc-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            margin-bottom: 16px;
+        }
+
+        .discipline-card[data-disc="drone"] .disc-icon {
+            background: var(--accent-1-bg);
+            color: var(--accent-1);
+        }
+
+        .discipline-card[data-disc="proj-drone"] .disc-icon {
+            background: var(--accent-2-bg);
+            color: var(--accent-2);
+        }
+
+        .discipline-card[data-disc="imp3d"] .disc-icon {
+            background: var(--accent-3-bg);
+            color: var(--accent-3);
+        }
+
+        .discipline-card[data-disc="proj-imp3d"] .disc-icon {
+            background: var(--accent-4-bg);
+            color: var(--accent-4);
+        }
+
+        .disc-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .disc-hours {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            background: var(--bg-secondary);
+            padding: 3px 10px;
+            border-radius: 50px;
+            margin-bottom: 12px;
+        }
+
+        .disc-ementa {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+            line-height: 1.65;
+        }
+
+        .disc-professor {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+            font-weight: 500;
+        }
+
+        .disc-professor .material-symbols-rounded {
+            font-size: 16px;
+        }
+
+        .disc-details {
+            list-style: none;
+        }
+
+        .disc-details summary {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            cursor: pointer;
+            padding: 4px 0;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .disc-details summary .material-symbols-rounded {
+            font-size: 16px;
+            transition: transform 0.2s;
+        }
+
+        .disc-details[open] summary .material-symbols-rounded {
+            transform: rotate(90deg);
+        }
+
+        .disc-details-list {
+            list-style: none;
+            padding: 8px 0 0 4px;
+        }
+
+        .disc-details-list li {
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            padding: 3px 0 3px 16px;
+            position: relative;
+        }
+
+        .disc-details-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 11px;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--surface);
+        }
+
+        /* ── Footer ── */
+        .footer {
+            text-align: center;
+            padding: 40px 24px;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            border-top: 1px solid var(--border);
+        }
+
+        /* ── Animations ── */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ── Responsive ── */
+        @media (max-width: 768px) {
+            .header-logos {
+                gap: 24px;
+                margin-bottom: 24px;
+            }
+
+            .header-logos img {
+                height: 48px;
+            }
+
+            .hero {
+                padding: 32px 20px 40px;
+            }
+
+            .section {
+                padding: 40px 0;
+            }
+
+            .hero-stats {
+                gap: 24px;
+            }
+
+            .disciplines-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ── Scrollbar ── */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #eef1f6;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #c7cdd8;
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ── Hero ── -->
+    <header class="hero">
+        <div class="header-logos">
+            <img src="pronatec.png" alt="Pronatec – Programa Nacional de Acesso ao Ensino Técnico e Emprego">
+            <img src="ifes-cachoeiro.png" alt="IFES – Instituto Federal do Espírito Santo">
+        </div>
+
+        <!-- Lightbox Overlay -->
+        <div class="lightbox-overlay" id="lightbox">
+            <button class="lightbox-close" aria-label="Fechar">&times;</button>
+            <img src="" alt="Imagem ampliada" id="lightboxImg">
+        </div>
+        <div class="hero-badge">
+            <span class="material-symbols-rounded" style="font-size:16px">school</span>
+            Projeto Pedagógico de Curso
+        </div>
+        <h1>Drones e Impressoras 3D</h1>
+        <p>Operação e Manutenção — Aprenda a operar drones para mapeamento aéreo e a modelar e imprimir peças em 3D, da
+            teoria à prática de campo e laboratório.</p>
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <span class="hero-stat-value">200h</span>
+                <span class="hero-stat-label">Carga Horária</span>
+            </div>
+            <div class="hero-stat">
+                <span class="hero-stat-value">4</span>
+                <span class="hero-stat-label">Disciplinas</span>
+            </div>
+            <div class="hero-stat">
+                <span class="hero-stat-value">2</span>
+                <span class="hero-stat-label">Projetos Integradores</span>
+            </div>
+        </div>
+    </header>
+
+
+
+    <!-- ── Disciplinas ── -->
+    <section class="section" id="disciplinas">
+        <div class="container">
+            <div class="section-header">
+                <h2>Disciplinas</h2>
+                <p>Matriz curricular organizada em duas áreas com projetos integradores</p>
+            </div>
+            <div class="disciplines-grid">
+
+                <!-- Fundamentos de Drones -->
+                <div class="discipline-card" data-disc="drone">
+                    <div class="disc-icon">
+                        <span class="material-symbols-rounded">flight</span>
+                    </div>
+                    <h3 class="disc-title">Fundamentos, Operação e Mapeamento com Drones</h3>
+                    <span class="disc-hours">
+                        <span class="material-symbols-rounded" style="font-size:14px">schedule</span>
+                        75 horas
+                    </span>
+                    <p class="disc-ementa">Introdução aos Sistemas de Aeronaves Remotamente Pilotadas (RPAs).
+                        Classificação, componentes e funcionamento dos drones. Princípios de voo, estabilidade e
+                        navegação. Tipos de sensores e câmeras embarcadas. Fundamentos de aerofotogrametria aplicada ao
+                        mapeamento aéreo. Planejamento de missões de voo. Execução de voos para levantamento de dados
+                        geoespaciais. Noções de segurança operacional, legislação vigente e responsabilidade técnica.
+                    </p>
+                    <div class="disc-professor">
+                        <span class="material-symbols-rounded">person</span>
+                        Lyndemberg Campelo Correia
+                    </div>
+                    <details class="disc-details">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Objetivo Geral
+                        </summary>
+                        <p class="disc-ementa" style="padding:8px 0 0 4px">Capacitar o estudante para operar drones de
+                            forma segura e aplicar técnicas básicas de mapeamento aéreo, compreendendo o planejamento, a
+                            execução de voos e a coleta de dados geoespaciais.</p>
+                    </details>
+                    <details class="disc-details" style="margin-top:8px">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Objetivos Específicos
+                        </summary>
+                        <ul class="disc-details-list">
+                            <li>Compreender os conceitos, classificações e componentes dos RPAs</li>
+                            <li>Entender os princípios básicos de aerofotogrametria aplicada</li>
+                            <li>Planejar missões de voo para mapeamento aéreo</li>
+                            <li>Executar voos controlados para coleta de imagens georreferenciadas</li>
+                            <li>Aplicar normas de segurança e legislação vigente</li>
+                            <li>Reconhecer aplicações práticas do uso de drones em diferentes setores produtivos</li>
+                        </ul>
+                    </details>
+                    <details class="disc-details" style="margin-top:8px">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Conteúdos Programáticos
+                        </summary>
+                        <ul class="disc-details-list">
+                            <li>Introdução aos RPAs e suas aplicações</li>
+                            <li>Componentes e funcionamento dos drones</li>
+                            <li>Princípios de voo e estabilidade</li>
+                            <li>Sensores, câmeras e tipos de imageamento</li>
+                            <li>Fundamentos de aerofotogrametria</li>
+                            <li>Planejamento de missões de voo</li>
+                            <li>Parâmetros técnicos de voo (altura, GSD, sobreposição)</li>
+                            <li>Execução de voos e coleta de dados</li>
+                            <li>Segurança operacional e legislação</li>
+                            <li>Aplicações técnicas do mapeamento por drones</li>
+                        </ul>
+                    </details>
+                    <details class="disc-details" style="margin-top:8px">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Metodologia
+                        </summary>
+                        <p class="disc-ementa" style="padding:8px 0 0 4px">Metodologia teórico-prática, com aulas
+                            expositivas dialogadas, estudos de caso, demonstrações técnicas, simulações de planejamento
+                            de voo e atividades práticas em campo controlado. Abordagens ativas de aprendizagem, como
+                            resolução de problemas e situações reais.</p>
+                    </details>
+                    <details class="disc-details" style="margin-top:8px">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Avaliação da Aprendizagem
+                        </summary>
+                        <ul class="disc-details-list">
+                            <li>Participação nas atividades teóricas e práticas</li>
+                            <li>Desempenho nas atividades de planejamento e execução de voo</li>
+                            <li>Realização de exercícios práticos e estudos de caso</li>
+                            <li>Comprometimento com as normas de segurança e boas práticas</li>
+                        </ul>
+                    </details>
+                </div>
+
+                <!-- Projeto Drones -->
+                <div class="discipline-card" data-disc="proj-drone">
+                    <div class="disc-icon">
+                        <span class="material-symbols-rounded">map</span>
+                    </div>
+                    <h3 class="disc-title">Projeto – Mapeamento Aéreo com Drones</h3>
+                    <span class="disc-hours">
+                        <span class="material-symbols-rounded" style="font-size:14px">schedule</span>
+                        25 horas
+                    </span>
+                    <p class="disc-ementa">Desenvolvimento de projeto envolvendo o uso de drones para mapeamento aéreo.
+                        Definição da área de estudo. Planejamento da missão de voo. Execução do levantamento
+                        aerofotogramétrico. Organização, análise inicial dos dados coletados e elaboração de relatório
+                        técnico simplificado. Apresentação dos resultados do projeto.</p>
+                    <div class="disc-professor">
+                        <span class="material-symbols-rounded">person</span>
+                        Lyndemberg Campelo Correia
+                    </div>
+                    <details class="disc-details">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Objetivo Geral
+                        </summary>
+                        <p class="disc-ementa" style="padding:8px 0 0 4px">Integrar e aplicar os conhecimentos
+                            adquiridos no componente de drones por meio do desenvolvimento de um projeto prático de
+                            mapeamento aéreo.</p>
+                    </details>
+                    <details class="disc-details" style="margin-top:8px">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Objetivos Específicos
+                        </summary>
+                        <ul class="disc-details-list">
+                            <li>Planejar uma missão de mapeamento com drones</li>
+                            <li>Executar voos para coleta de dados geoespaciais</li>
+                            <li>Organizar e interpretar os dados obtidos</li>
+                            <li>Elaborar relatório técnico do projeto desenvolvido</li>
+                            <li>Apresentar os resultados de forma clara e técnica</li>
+                        </ul>
+                    </details>
+                    <details class="disc-details" style="margin-top:8px">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Metodologia
+                        </summary>
+                        <p class="disc-ementa" style="padding:8px 0 0 4px">Aprendizagem baseada em projetos, com
+                            orientação docente, trabalho colaborativo, atividades práticas e acompanhamento sistemático
+                            das etapas do projeto, desde o planejamento até a apresentação final.</p>
+                    </details>
+                    <details class="disc-details" style="margin-top:8px">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Avaliação da Aprendizagem
+                        </summary>
+                        <ul class="disc-details-list">
+                            <li>Planejamento técnico da missão de voo</li>
+                            <li>Execução adequada das atividades práticas</li>
+                            <li>Organização e qualidade do relatório técnico</li>
+                            <li>Apresentação final do projeto</li>
+                        </ul>
+                    </details>
+                </div>
+
+                <!-- Fundamentos Impressora 3D -->
+                <div class="discipline-card" data-disc="imp3d">
+                    <div class="disc-icon">
+                        <span class="material-symbols-rounded">view_in_ar</span>
+                    </div>
+                    <h3 class="disc-title">Fundamentos, Modelagem e Operação de Impressora 3D</h3>
+                    <span class="disc-hours">
+                        <span class="material-symbols-rounded" style="font-size:14px">schedule</span>
+                        75 horas
+                    </span>
+                    <p class="disc-ementa">Introdução à manufatura aditiva e impressão 3D. Tipos de impressoras 3D,
+                        tecnologias de impressão (FDM, SLA, SLS), e materiais utilizados. Modelagem tridimensional com
+                        softwares de CAD (AutoCAD, Tinkercad, Fusion 360). Noções de fatiamento (slicer) e configuração
+                        de parâmetros de impressão. Operação e controle das impressoras 3D. Avaliação da qualidade das
+                        peças produzidas e técnicas de pós-processamento. Aplicações em prototipagem rápida, indústria,
+                        medicina, design e arquitetura.</p>
+                    <div class="disc-professor">
+                        <span class="material-symbols-rounded">person</span>
+                        Bruno Missi Xavier
+                    </div>
+                    <details class="disc-details">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Objetivo Geral
+                        </summary>
+                        <p class="disc-ementa" style="padding:8px 0 0 4px">Capacitar o aluno para modelar peças em 3D,
+                            operar impressoras 3D e produzir protótipos e peças com qualidade técnica, aplicando as
+                            noções de materiais, processos e configurações para diferentes necessidades.</p>
+                    </details>
+                    <details class="disc-details" style="margin-top:8px">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Objetivos Específicos
+                        </summary>
+                        <ul class="disc-details-list">
+                            <li>Compreender os princípios de funcionamento das impressoras 3D e suas aplicações
+                                industriais</li>
+                            <li>Modelar peças tridimensionais utilizando software CAD</li>
+                            <li>Configurar e otimizar parâmetros de impressão para diferentes tipos de materiais e peças
+                            </li>
+                            <li>Operar impressoras 3D para a produção de peças e protótipos</li>
+                            <li>Avaliar a qualidade das peças produzidas e realizar o pós-processamento</li>
+                        </ul>
+                    </details>
+                    <details class="disc-details" style="margin-top:8px">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Conteúdos Programáticos
+                        </summary>
+                        <ul class="disc-details-list">
+                            <li>Fundamentos de manufatura aditiva e impressão 3D</li>
+                            <li>Tipos de impressoras 3D e tecnologias de impressão</li>
+                            <li>Modelagem em CAD: principais ferramentas e técnicas</li>
+                            <li>Software de fatiamento (slicer) e configurações de impressão</li>
+                            <li>Materiais utilizados na impressão 3D</li>
+                            <li>Processos de operação de impressoras 3D</li>
+                            <li>Análise de qualidade de impressão e pós-processamento de peças</li>
+                            <li>Aplicações industriais da impressão 3D</li>
+                        </ul>
+                    </details>
+                    <details class="disc-details" style="margin-top:8px">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Metodologia
+                        </summary>
+                        <p class="disc-ementa" style="padding:8px 0 0 4px">Metodologia teórico-prática, com aulas
+                            expositivas, práticas laboratoriais, estudos de caso e atividades hands-on. Acesso a
+                            ambientes de fabricação digital para aplicar os conhecimentos de modelagem e impressão 3D em
+                            peças reais. Aprendizagem ativa com desenvolvimento de projetos aplicados e resolução de
+                            problemas técnicos.</p>
+                    </details>
+                    <details class="disc-details" style="margin-top:8px">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Avaliação da Aprendizagem
+                        </summary>
+                        <ul class="disc-details-list">
+                            <li>Participação nas atividades teóricas e práticas</li>
+                            <li>Qualidade e inovação nas peças modeladas e impressas</li>
+                            <li>Desempenho nas atividades práticas, incluindo o uso correto das ferramentas e máquinas
+                            </li>
+                            <li>Cumprimento de requisitos técnicos e prazos durante as atividades práticas e projetos
+                            </li>
+                        </ul>
+                    </details>
+                </div>
+
+                <!-- Projeto Impressão 3D -->
+                <div class="discipline-card" data-disc="proj-imp3d">
+                    <div class="disc-icon">
+                        <span class="material-symbols-rounded">precision_manufacturing</span>
+                    </div>
+                    <h3 class="disc-title">Projeto – Impressão 3D</h3>
+                    <span class="disc-hours">
+                        <span class="material-symbols-rounded" style="font-size:14px">schedule</span>
+                        25 horas
+                    </span>
+                    <p class="disc-ementa">Desenvolvimento de um projeto prático de impressão 3D. O aluno será
+                        responsável pela modelagem e impressão de um protótipo ou peça, desde o planejamento até a
+                        execução e análise da qualidade. O projeto incluirá a escolha do material, configuração da
+                        impressora, produção das peças e avaliação final do protótipo.</p>
+                    <div class="disc-professor">
+                        <span class="material-symbols-rounded">person</span>
+                        Bruno Missi Xavier
+                    </div>
+                    <details class="disc-details">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Objetivo Geral
+                        </summary>
+                        <p class="disc-ementa" style="padding:8px 0 0 4px">Aplicar os conhecimentos adquiridos na
+                            disciplina de impressão 3D para a realização de um projeto prático, desenvolvendo uma peça
+                            ou protótipo, desde a modelagem até a impressão e avaliação final.</p>
+                    </details>
+                    <details class="disc-details" style="margin-top:8px">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Objetivos Específicos
+                        </summary>
+                        <ul class="disc-details-list">
+                            <li>Planejar um projeto de impressão 3D, escolhendo o material e as especificações</li>
+                            <li>Modelar a peça ou protótipo no software CAD</li>
+                            <li>Configurar a impressora 3D para produzir a peça</li>
+                            <li>Realizar a impressão e avaliar a qualidade das peças produzidas</li>
+                            <li>Apresentar o projeto de forma técnica, destacando o processo e os resultados</li>
+                        </ul>
+                    </details>
+                    <details class="disc-details" style="margin-top:8px">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Metodologia
+                        </summary>
+                        <p class="disc-ementa" style="padding:8px 0 0 4px">Aprendizagem baseada em projetos, com
+                            orientação contínua e prática em laboratório. O aluno aplicará os conceitos adquiridos na
+                            disciplina anterior para desenvolver um protótipo real ou simulado, documentando o processo
+                            técnico, realizando testes e ajustes conforme necessário.</p>
+                    </details>
+                    <details class="disc-details" style="margin-top:8px">
+                        <summary>
+                            <span class="material-symbols-rounded">chevron_right</span>
+                            Avaliação da Aprendizagem
+                        </summary>
+                        <ul class="disc-details-list">
+                            <li>Planejamento e organização do projeto</li>
+                            <li>Qualidade e precisão na modelagem e impressão da peça</li>
+                            <li>Cumprimento das especificações técnicas e prazos estabelecidos</li>
+                            <li>Clareza e precisão na apresentação técnica do projeto, incluindo relatório e defesa oral
+                            </li>
+                        </ul>
+                    </details>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Drones e Impressoras 3D: Operação e Manutenção – Matriz Curricular 200h &middot; Projeto Pedagógico de Curso
+        </p>
+    </footer>
+
+    <script>
+        // ── Lightbox ──
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxClose = lightbox.querySelector('.lightbox-close');
+
+        document.querySelectorAll('.header-logos img').forEach(img => {
+            img.addEventListener('click', () => {
+                lightboxImg.src = img.src;
+                lightboxImg.alt = img.alt;
+                lightbox.classList.add('active');
+            });
+        });
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+        }
+
+        lightboxClose.addEventListener('click', (e) => { e.stopPropagation(); closeLightbox(); });
+        lightbox.addEventListener('click', closeLightbox);
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+    </script>
+</body>
+
+</html>

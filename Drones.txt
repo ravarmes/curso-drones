@@ -1,0 +1,134 @@
+Fundamentos, Operação e Mapeamento com Drones 
+Carga horária: 75 horas 
+Ementa 
+Introdução aos Sistemas de Aeronaves Remotamente Pilotadas (RPAs). Classificação, componentes e 
+funcionamento dos drones. Princípios de voo, estabilidade e navegação. Tipos de sensores e câmeras 
+embarcadas. Fundamentos de aerofotogrametria aplicada ao mapeamento aéreo. Planejamento de missões 
+de voo: definição de área, altura de voo, GSD, sobreposição longitudinal e lateral. Execução de voos para 
+levantamento de dados geoespaciais. Noções de segurança operacional, legislação vigente e 
+responsabilidade técnica. Aplicações do mapeamento por drones nas áreas de engenharia, agricultura, meio 
+ambiente e planejamento territorial. 
+Objetivo Geral 
+Capacitar o estudante para operar drones de forma segura e aplicar técnicas básicas de mapeamento aéreo, 
+compreendendo o planejamento, a execução de voos e a coleta de dados geoespaciais. 
+Objetivos Específicos 
+ Compreender os conceitos, classificações e componentes dos RPAs. 
+ Entender os princípios básicos de aerofotogrametria aplicada. 
+ Planejar missões de voo para mapeamento aéreo. 
+ Executar voos controlados para coleta de imagens georreferenciadas. 
+ Aplicar normas de segurança e legislação vigente. 
+ Reconhecer aplicações práticas do uso de drones em diferentes setores produtivos. 
+Conteúdos Programáticos 
+ Introdução aos RPAs e suas aplicações 
+ Componentes e funcionamento dos drones 
+ Princípios de voo e estabilidade 
+ Sensores, câmeras e tipos de imageamento 
+ Fundamentos de aerofotogrametria 
+ Planejamento de missões de voo 
+ Parâmetros técnicos de voo (altura, GSD, sobreposição) 
+ Execução de voos e coleta de dados 
+ Segurança operacional e legislação 
+ Aplicações técnicas do mapeamento por drones 
+Metodologia 
+A metodologia adotada será teórico-prática, com aulas expositivas dialogadas, estudos de caso, 
+demonstrações técnicas, simulações de planejamento de voo e atividades práticas em campo controlado. 
+Serão utilizadas abordagens ativas de aprendizagem, como resolução de problemas e situações reais, 
+favorecendo a integração entre teoria e prática e a contextualização com demandas do mundo do trabalho. 
+Avaliação da Aprendizagem 
+A avaliação será processual e contínua, considerando: 
+ Participação nas atividades teóricas e práticas; 
+ Desempenho nas atividades de planejamento e execução de voo; 
+ Realização de exercícios práticos e estudos de caso; 
+ Comprometimento com as normas de segurança e boas práticas. 
+Projeto – Mapeamento Aéreo com Drones 
+Carga horária: 25 horas 
+Ementa 
+Desenvolvimento de projeto envolvendo o uso de drones para mapeamento aéreo. Definição da área de 
+estudo. Planejamento da missão de voo. Execução do levantamento aerofotogramétrico. Organização, análise 
+inicial dos dados coletados e elaboração de relatório técnico simplificado. Apresentação dos resultados do 
+projeto. 
+Objetivo Geral 
+Integrar e aplicar os conhecimentos adquiridos no componente de drones por meio do desenvolvimento de 
+um projeto prático de mapeamento aéreo. 
+Objetivos Específicos 
+ Planejar uma missão de mapeamento com drones. 
+ Executar voos para coleta de dados geoespaciais. 
+ Organizar e interpretar os dados obtidos. 
+ Elaborar relatório técnico do projeto desenvolvido. 
+ Apresentar os resultados de forma clara e técnica. 
+Metodologia 
+O Projeto Integrador será desenvolvido por meio de aprendizagem baseada em projetos, com orientação 
+docente, trabalho colaborativo, atividades práticas e acompanhamento sistemático das etapas do projeto, 
+desde o planejamento até a apresentação final. 
+Avaliação da Aprendizagem 
+A avaliação considerará: 
+ Planejamento técnico da missão de voo; 
+ Execução adequada das atividades práticas; 
+ Organização e qualidade do relatório técnico; 
+ Apresentação final do projeto. 
+Fundamentos, Modelagem e Operação de Impressora 3D 
+Carga horária: 75 horas 
+Ementa 
+Introdução à manufatura aditiva e impressão 3D. Tipos de impressoras 3D, tecnologias de impressão (FDM, 
+SLA, SLS), e materiais utilizados (plásticos, resinas, metais, etc.). Modelagem tridimensional com softwares de 
+CAD (AutoCAD, Tinkercad, Fusion 360). Noções de fatiamento (slicer) e configuração de parâmetros de 
+impressão. Operação e controle das impressoras 3D. Avaliação da qualidade das peças produzidas e técnicas 
+de pós-processamento. Aplicações de impressão 3D em prototipagem rápida, indústria, medicina, design, e 
+arquitetura. 
+Objetivo Geral 
+Capacitar o aluno para modelar peças em 3D, operar impressoras 3D e produzir protótipos e peças com 
+qualidade técnica, aplicando as noções de materiais, processos e configurações para diferentes necessidades. 
+Objetivos Específicos 
+ Compreender os princípios de funcionamento das impressoras 3D e suas aplicações industriais. 
+ Modelar peças tridimensionais utilizando software CAD. 
+ Configurar e otimizar parâmetros de impressão para diferentes tipos de materiais e peças. 
+ Operar impressoras 3D para a produção de peças e protótipos. 
+ Avaliar a qualidade das peças produzidas e realizar o pós-processamento. 
+Conteúdos Programáticos 
+ Fundamentos de manufatura aditiva e impressão 3D 
+ Tipos de impressoras 3D e tecnologias de impressão 
+ Modelagem em CAD: principais ferramentas e técnicas 
+ Software de fatiamento (slicer) e configurações de impressão 
+ Materiais utilizados na impressão 3D 
+ Processos de operação de impressoras 3D 
+ Análise de qualidade de impressão e pós-processamento de peças 
+ Aplicações industriais da impressão 3D 
+Metodologia 
+A metodologia será teórico-prática, com aulas expositivas, práticas laboratoriais, estudos de caso e atividades 
+hands-on. O aluno terá acesso a ambientes de fabricação digital, como laboratórios de prototipagem, onde 
+poderá aplicar os conhecimentos de modelagem e impressão 3D em peças reais. Será incentivada a 
+aprendizagem ativa, com desenvolvimento de projetos aplicados, resolução de problemas técnicos e 
+aplicação de conceitos em situações reais de mercado. 
+Avaliação da Aprendizagem 
+A avaliação será processual e contínua, e considerará os seguintes aspectos: 
+ Participação nas atividades teóricas e práticas; 
+ Qualidade e inovação nas peças modeladas e impressas; 
+ Desempenho nas atividades práticas, incluindo o uso correto das ferramentas e máquinas; 
+ Cumprimento de requisitos técnicos e prazos durante as atividades práticas e projetos. 
+Projeto – Impressão 3D 
+Carga horária: 25 horas 
+Ementa 
+Desenvolvimento de um projeto prático de impressão 3D. O aluno será responsável pela modelagem e 
+impressão de um protótipo ou peça, desde o planejamento até a execução e análise da qualidade. O projeto 
+incluirá a escolha do material, configuração da impressora, produção das peças e avaliação final do protótipo. 
+Objetivo Geral 
+Aplicar os conhecimentos adquiridos na disciplina de impressão 3D para a realização de um projeto prático, 
+desenvolvendo uma peça ou protótipo, desde a modelagem até a impressão e avaliação final. 
+Objetivos Específicos 
+ Planejar um projeto de impressão 3D, escolhendo o material e as especificações. 
+ Modelar a peça ou protótipo no software CAD. 
+ Configurar a impressora 3D para produzir a peça. 
+ Realizar a impressão e avaliar a qualidade das peças produzidas. 
+ Apresentar o projeto de forma técnica, destacando o processo e os resultados. 
+Metodologia 
+A metodologia será de aprendizagem baseada em projetos, com orientação contínua e prática em 
+laboratório. O aluno aplicará os conceitos adquiridos na disciplina anterior para desenvolver um protótipo 
+real ou simulado, documentando o processo técnico, realizando testes e ajustes conforme necessário. A 
+orientação será focada no acompanhamento da execução do projeto, desde a modelagem até a 
+apresentação final. 
+Avaliação da Aprendizagem 
+A avaliação será realizada com base nos seguintes critérios: 
+ Planejamento e organização do projeto; 
+ Qualidade e precisão na modelagem e impressão da peça; 
+ Cumprimento das especificações técnicas e prazos estabelecidos; 
+ Clareza e precisão na apresentação técnica do projeto, incluindo relatório e defesa oral.
